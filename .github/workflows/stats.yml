@@ -1,0 +1,38 @@
+# プロフィールの統計の SVG を毎日作り、output ブランチに置く (main にはコミットしない)
+name: stats
+on:
+  schedule:
+    - cron: "0 15 * * *" # 日本時間 0:00
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["gen/**", ".github/workflows/stats.yml"]
+permissions:
+  contents: write
+concurrency: stats
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: gen/go.mod
+      - name: SVG を作る
+        working-directory: gen
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CGO_ENABLED: "0"
+        run: go run . -login "$GITHUB_REPOSITORY_OWNER" -out ../out
+      - name: output ブランチに置く (履歴は持たず毎回 1 コミットで上書き)
+        working-directory: out
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "stats: $(date -u +%F)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

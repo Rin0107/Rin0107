@@ -1,47 +1,30 @@
-<!-- 1. GitHub usernameを変更 -->
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=username" />
-</div>
+バックエンドエンジニア。<br>
+気ままにウェブアプリを作ったり勉強したりしています。
 
+<a href="https://rin0107.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg">
+    <img alt="くわしくはこちら (rin0107.github.io)" src="assets/portfolio-light.svg" width="460">
+  </picture>
+</a>
 
-<!-- 2. プロフィールや連絡先を変更 -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hi there
+## Activities
 
-- 🧑‍💻 I'm a backend engineer.
-- 🌱 I’m currently learning go!
-- 📫 How to reach me: [Twitter - @りん](https://x.com/rin_giraffe107)
-<br>
+<!-- 統計の SVG は .github/workflows/stats.yml が毎日作り、output ブランチに置く -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rin0107/Rin0107/output/stats-dark.svg">
+  <img alt="2026 年のコミット数・貢献の合計・最長連続コミット日数" src="https://raw.githubusercontent.com/Rin0107/Rin0107/output/stats-light.svg" width="48%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rin0107/Rin0107/output/langs-dark.svg">
+  <img alt="使っている言語の割合" src="https://raw.githubusercontent.com/Rin0107/Rin0107/output/langs-light.svg" width="48%">
+</picture>
 
+## Skills
 
-<!-- 3. 好きな技術スタックに変更 -->
-<!-- ライトモート：theme=light, ダークモート：theme=dark -->
-<!-- アイコンの選択肢一覧：https://arc.net/l/quote/zizyykfh -->
-## 🌱 Skills
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,ts,php,laravel,go,ruby,rails,docker,graphql,mysql,nodejs,postman" />
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,ts,php,laravel,go,ruby,rails,docker,graphql,mysql,nodejs,postman">
+  <img alt="HTML, CSS, JavaScript, TypeScript, PHP, Laravel, Go, Ruby, Rails, Docker, GraphQL, MySQL, Node.js, Postman" src="https://skillicons.dev/icons?theme=light&perline=7&i=html,css,js,ts,php,laravel,go,ruby,rails,docker,graphql,mysql,nodejs,postman">
+</picture>
 
-
-<!-- 4. GitHub usernameを変更, 2箇所 -->
-<!-- ライトモート：theme=light, ダークモート：theme=vue-dark  -->
-## 🏃‍♀️ Activities
-<div align="left"> 
-  <img alt="Top Langs" height="170px" src="https://github-readme-stats.vercel.app/api?username=Rin0107&theme=vue-dark&layout=compact" />
-  <img alt="github stats" height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rin0107&theme=vue-dark&layout=compact" />
-</div>
-
-
-<!--
-This repository is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+[X @rin_giraffe107](https://x.com/rin_giraffe107)
