@@ -23,7 +23,7 @@
 ## Skills
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,ts,php,laravel,go,ruby,rails,docker,graphql,mysql,nodejs,postman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&perline=7&i=html%2Ccss%2Cjs%2Cts%2Cphp%2Claravel%2Cgo%2Cruby%2Crails%2Cdocker%2Cgraphql%2Cmysql%2Cnodejs%2Cpostman">
   <img alt="HTML, CSS, JavaScript, TypeScript, PHP, Laravel, Go, Ruby, Rails, Docker, GraphQL, MySQL, Node.js, Postman" src="https://skillicons.dev/icons?theme=light&perline=7&i=html,css,js,ts,php,laravel,go,ruby,rails,docker,graphql,mysql,nodejs,postman">
 </picture>
 
