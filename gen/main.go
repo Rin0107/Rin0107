@@ -264,12 +264,12 @@ var themes = map[string]theme{
 
 const font = `font-family="'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic','Noto Sans JP',system-ui,sans-serif"`
 
-const cardW, cardH = 420, 168
+const cardW, cardH = 420, 210
 
 func frame(th theme, title, body string) string {
 	return fmt.Sprintf(`<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-label="%s" %s>
 <rect x="0.5" y="0.5" width="%d" height="%d" rx="10" fill="%s" stroke="%s"/>
-<text x="24" y="38" font-size="17" font-weight="700" fill="%s">%s</text>
+<text x="24" y="44" font-size="22" font-weight="700" fill="%s">%s</text>
 %s</svg>
 `, cardW, cardH, cardW, cardH, html.EscapeString(title), font, cardW-1, cardH-1, th.bg, th.line, th.accent, html.EscapeString(title), body)
 }
@@ -282,9 +282,9 @@ func statsSVG(th theme, year, commits, others, streak int) string {
 	}
 	var b strings.Builder
 	for i, r := range rows {
-		y := 76 + i*32
-		fmt.Fprintf(&b, `<text x="24" y="%d" font-size="14" fill="%s">%s</text>`, y, th.muted, html.EscapeString(r[0]))
-		fmt.Fprintf(&b, `<text x="%d" y="%d" font-size="16" font-weight="700" fill="%s" text-anchor="end">%s</text>`+"\n", cardW-24, y, th.fg, html.EscapeString(r[1]))
+		y := 96 + i*40
+		fmt.Fprintf(&b, `<text x="24" y="%d" font-size="18" fill="%s">%s</text>`, y, th.muted, html.EscapeString(r[0]))
+		fmt.Fprintf(&b, `<text x="%d" y="%d" font-size="22" font-weight="700" fill="%s" text-anchor="end">%s</text>`+"\n", cardW-24, y, th.fg, html.EscapeString(r[1]))
 	}
 	return frame(th, fmt.Sprint(year), b.String())
 }
@@ -296,20 +296,20 @@ func langsSVG(th theme, langs []lang) string {
 	}
 	var b strings.Builder
 	barW := float64(cardW - 48)
-	fmt.Fprintf(&b, `<clipPath id="r"><rect x="24" y="56" width="%.0f" height="10" rx="5"/></clipPath><g clip-path="url(#r)">`, barW)
+	fmt.Fprintf(&b, `<clipPath id="r"><rect x="24" y="64" width="%.0f" height="14" rx="7"/></clipPath><g clip-path="url(#r)">`, barW)
 	x := 24.0
 	for _, l := range langs {
 		w := barW * float64(l.Size) / float64(max(total, 1))
-		fmt.Fprintf(&b, `<rect x="%.2f" y="56" width="%.2f" height="10" fill="%s"/>`, x, w, html.EscapeString(l.Color))
+		fmt.Fprintf(&b, `<rect x="%.2f" y="64" width="%.2f" height="14" fill="%s"/>`, x, w, html.EscapeString(l.Color))
 		x += w
 	}
 	b.WriteString("</g>\n")
 	for i, l := range langs {
 		cx := 24 + (i%2)*186
-		cy := 96 + (i/2)*24
+		cy := 120 + (i/2)*32
 		pct := 100 * float64(l.Size) / float64(max(total, 1))
-		fmt.Fprintf(&b, `<circle cx="%d" cy="%d" r="5" fill="%s"/><text x="%d" y="%d" font-size="13" fill="%s">%s <tspan fill="%s">%.1f%%</tspan></text>`+"\n",
-			cx+5, cy-4, html.EscapeString(l.Color), cx+16, cy, th.fg, html.EscapeString(l.Name), th.muted, pct)
+		fmt.Fprintf(&b, `<circle cx="%d" cy="%d" r="7" fill="%s"/><text x="%d" y="%d" font-size="17" fill="%s">%s <tspan fill="%s">%.1f%%</tspan></text>`+"\n",
+			cx+7, cy-6, html.EscapeString(l.Color), cx+20, cy, th.fg, html.EscapeString(l.Name), th.muted, pct)
 	}
 	return frame(th, "Languages", b.String())
 }
