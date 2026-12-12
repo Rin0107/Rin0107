@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" role="img" aria-label="2026" font-family="'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic','Noto Sans JP',system-ui,sans-serif">
+<rect x="0.5" y="0.5" width="419" height="209" rx="10" fill="#121211" stroke="#3a3a36"/>
+<text x="24" y="44" font-size="22" font-weight="700" fill="#a9b5f5">2026</text>
+<text x="24" y="96" font-size="18" fill="#b3b2aa">コミット</text><text x="396" y="96" font-size="22" font-weight="700" fill="#f2f1ec" text-anchor="end">2,133</text>
+<text x="24" y="136" font-size="18" fill="#b3b2aa">今年の貢献の合計</text><text x="396" y="136" font-size="22" font-weight="700" fill="#f2f1ec" text-anchor="end">3</text>
+<text x="24" y="176" font-size="18" fill="#b3b2aa">今年の最長連続コミット日数</text><text x="396" y="176" font-size="22" font-weight="700" fill="#f2f1ec" text-anchor="end">9 日</text>
+</svg>
