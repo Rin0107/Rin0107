@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" role="img" aria-label="Languages" font-family="'Zen Kaku Gothic New','Hiragino Sans','Yu Gothic','Noto Sans JP',system-ui,sans-serif">
+<rect x="0.5" y="0.5" width="419" height="209" rx="10" fill="#ffffff" stroke="#d9d8d2"/>
+<text x="24" y="44" font-size="22" font-weight="700" fill="#3346a8">Languages</text>
+<clipPath id="r"><rect x="24" y="64" width="372" height="14" rx="7"/></clipPath><g clip-path="url(#r)"><rect x="24.00" y="64" width="187.36" height="14" fill="#3178c6"/><rect x="211.36" y="64" width="102.54" height="14" fill="#00ADD8"/><rect x="313.89" y="64" width="21.10" height="14" fill="#e34c26"/><rect x="335.00" y="64" width="17.11" height="14" fill="#f1e05a"/><rect x="352.11" y="64" width="13.66" height="14" fill="#701516"/><rect x="365.76" y="64" width="30.24" height="14" fill="#8b949e"/></g>
+<circle cx="31" cy="114" r="7" fill="#3178c6"/><text x="44" y="120" font-size="17" fill="#1c1c1a">TypeScript <tspan fill="#5c5c57">50.4%</tspan></text>
+<circle cx="217" cy="114" r="7" fill="#00ADD8"/><text x="230" y="120" font-size="17" fill="#1c1c1a">Go <tspan fill="#5c5c57">27.6%</tspan></text>
+<circle cx="31" cy="146" r="7" fill="#e34c26"/><text x="44" y="152" font-size="17" fill="#1c1c1a">HTML <tspan fill="#5c5c57">5.7%</tspan></text>
+<circle cx="217" cy="146" r="7" fill="#f1e05a"/><text x="230" y="152" font-size="17" fill="#1c1c1a">JavaScript <tspan fill="#5c5c57">4.6%</tspan></text>
+<circle cx="31" cy="178" r="7" fill="#701516"/><text x="44" y="184" font-size="17" fill="#1c1c1a">Ruby <tspan fill="#5c5c57">3.7%</tspan></text>
+<circle cx="217" cy="178" r="7" fill="#8b949e"/><text x="230" y="184" font-size="17" fill="#1c1c1a">その他 <tspan fill="#5c5c57">8.1%</tspan></text>
+</svg>
